@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстрація на подію</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container mt-5">
+    <h2 class="mb-4">Реєстрація на онлайн-лекцію</h2>
+    {% if error %}
+        <div class="alert alert-danger">{{ error }}</div>
+    {% endif %}
+    <form method="POST" class="card p-4 shadow-sm">
+        <div class="mb-3">
+            <label for="name" class="form-label">Ім'я</label>
+            <input type="text" class="form-control" id="name" name="name">
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" name="email">
+        </div>
+        <div class="mb-3">
+            <label for="time" class="form-label">Час участі</label>
+            <select class="form-select" id="time" name="time">
+                <option value=""> Оберіть час </option>
+                <option value="ранок">Ранок</option>
+                <option value="день">День</option>
+                <option value="вечір">Вечір</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Зареєструватися</button>
+    </form>
+</div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Цікаві країни</title></head>
+<body>
+    <h2>5 цікавих місць для подорожей:</h2>
+    <ul>
+        {% for place in places %}
+            <li>{{ place }}</li>
+        {% endfor %}
+    </ul>
+    <a href="{{ url_for('home') }}"><button>Назад</button></a>
+</body>
+</html>

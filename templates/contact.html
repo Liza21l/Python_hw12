@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Зв’язок</title></head>
+<body>
+    <h2>Зв’яжіться з нами</h2>
+    <form method="POST">
+        Ім’я: <input type="text" name="name"><br>
+        Повідомлення: <textarea name="message"></textarea><br>
+        <button type="submit">Надіслати</button>
+    </form>
+    <a href="{{ url_for('home') }}"><button>Назад</button></a>
+</body>
+</html>
